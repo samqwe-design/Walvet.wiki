@@ -1,0 +1,2 @@
+Welcome to the Walvet wiki!
+RFNwZdteqQpu9TmDpGbotRETmXxbswKpmE
